@@ -3,194 +3,495 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Adil Azizi Travel | Travel Beyond Borders</title>
-<meta name="description" content="Adil Azizi Travel Agency - Flight tickets, visa services, study abroad, Umrah and Hajj.">
+<meta name="description" content="Adil Azizi Travel - Flight Tickets, Visa Services, Study Abroad, Umrah and Hajj.">
+<title>ADIL AZIZI TRAVEL</title>
+
 <style>
-:root{--navy:#10243e;--orange:#f28c28;--light:#f5f7fa;--text:#263449}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;color:var(--text);line-height:1.7}
-header{background:var(--navy);color:white;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
-.logo{font-size:23px;font-weight:bold}
-.logo span{color:var(--orange)}
-nav{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
-nav a{color:white;text-decoration:none;font-size:14px}
-nav a:hover{color:var(--orange)}
-select{padding:9px;border-radius:7px;border:0}
-.hero{background:linear-gradient(120deg,#10243e,#1c4265);color:white;padding:95px 8%;text-align:center}
-.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.25;margin-bottom:18px}
-.hero h1 span{color:var(--orange)}
-.hero p{font-size:18px;max-width:700px;margin:0 auto 28px;color:#e1e9f2}
-.btn{display:inline-block;background:var(--orange);color:white;padding:12px 25px;border-radius:7px;text-decoration:none;font-weight:bold}
-.btn:hover{background:#d97716}
-section{padding:65px 7%}
-.section-title{text-align:center;margin-bottom:35px}
-.section-title h2{font-size:32px;color:var(--navy)}
-.section-title p{color:#6b7787}
-.services{background:var(--light)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.card{background:white;padding:25px;border-radius:12px;box-shadow:0 5px 22px #10243e12;border:1px solid #edf0f4}
-.card .symbol{font-size:34px;margin-bottom:10px}
-.card h3{color:var(--navy);margin-bottom:8px}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
-.about-box{background:var(--navy);color:white;padding:35px;border-radius:14px}
-.about-box h3{color:var(--orange);font-size:25px;margin-bottom:10px}
-.contact{background:var(--light)}
-.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
-.contact-item{background:white;padding:23px;border-radius:10px}
-.contact-item h3{color:var(--navy);margin-bottom:8px}
-.contact a{color:#d97716;text-decoration:none;overflow-wrap:anywhere}
-footer{background:#0b192b;color:#d5deea;text-align:center;padding:25px}
-footer span{color:var(--orange)}
-[dir="rtl"] body{text-align:right}
-[dir="rtl"] nav{flex-direction:row}
-@media(max-width:650px){
- header{justify-content:center;text-align:center}
- nav{justify-content:center}
- .hero{padding:65px 6%}
- .about{grid-template-columns:1fr}
- section{padding:48px 6%}
+:root {
+  --navy: #102b50;
+  --orange: #f58220;
+  --light: #f5f7fa;
+  --white: #ffffff;
+  --text: #263445;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Tahoma, sans-serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.7;
+}
+
+header {
+  background: white;
+  padding: 16px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 12px rgba(0,0,0,.07);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand-name {
+  font-size: 23px;
+  font-weight: 900;
+  letter-spacing: .5px;
+  color: var(--navy);
+  line-height: 1.3;
+}
+
+.brand-name span {
+  color: var(--orange);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--orange);
+}
+
+select {
+  padding: 9px 12px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 14px;
+  background: white;
+}
+
+.hero {
+  min-height: 490px;
+  padding: 90px 8%;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(10,31,58,.93), rgba(10,31,58,.68)),
+    url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+  color: white;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: clamp(34px, 5vw, 55px);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: var(--orange);
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 28px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--orange);
+  color: white;
+  padding: 13px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #df6d10;
+}
+
+section {
+  padding: 70px 8%;
+}
+
+.section-title {
+  text-align: center;
+  color: var(--navy);
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #687586;
+  margin-bottom: 38px;
+}
+
+.about {
+  background: var(--light);
+  text-align: center;
+}
+
+.about p {
+  max-width: 850px;
+  margin: auto;
+  font-size: 17px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.service-card {
+  padding: 28px 22px;
+  background: white;
+  border: 1px solid #e8edf2;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.05);
+  transition: .25s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--orange);
+}
+
+.service-icon {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.service-card h3 {
+  color: var(--navy);
+  margin-bottom: 9px;
+}
+
+.contact {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+}
+
+.contact .section-title {
+  color: white;
+}
+
+.contact-details {
+  max-width: 650px;
+  margin: 25px auto 0;
+  line-height: 2.2;
+  font-size: 16px;
+}
+
+.contact a {
+  color: #ffad62;
+  text-decoration: none;
+}
+
+footer {
+  background: #091b31;
+  color: white;
+  text-align: center;
+  padding: 22px 10px;
+  font-size: 14px;
+}
+
+[dir="rtl"] body {
+  font-family: Tahoma, Arial, sans-serif;
+}
+
+[dir="rtl"] .hero {
+  text-align: right;
+  background-position: center;
+}
+
+@media(max-width: 700px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 13px;
+  }
+
+  .hero {
+    min-height: 420px;
+    padding: 65px 7%;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+
+  .brand-name {
+    font-size: 21px;
+  }
 }
 </style>
 </head>
+
 <body>
+
 <header>
- <div class="logo">ADIL AZIZI <span>TRAVEL</span></div>
- <nav>
-  <a href="#home" data-t="home">Home</a>
-  <a href="#about" data-t="about">About</a>
-  <a href="#services" data-t="services">Services</a>
-  <a href="#contact" data-t="contact">Contact</a>
-  <select id="language" aria-label="Choose language">
-   <option value="en">English</option>
-   <option value="ps">پښتو</option>
-   <option value="fa">دری</option>
-  </select>
- </nav>
+  <div class="brand-name" id="brandName">
+    ADIL AZIZI <span>TRAVEL</span>
+  </div>
+
+  <nav>
+    <a href="#home" data-t="home">Home</a>
+    <a href="#about" data-t="about">About Us</a>
+    <a href="#services" data-t="services">Services</a>
+    <a href="#contact" data-t="contact">Contact</a>
+
+    <select id="language" aria-label="Select language">
+      <option value="en">English</option>
+      <option value="ps">پښتو</option>
+      <option value="fa">دری</option>
+    </select>
+  </nav>
 </header>
 
 <main>
-<section class="hero" id="home">
- <h1 data-t="heroTitle">Your Journey, <span>Our Priority</span></h1>
- <p data-t="heroText">Discover the world with confidence. We make your travel plans simple, comfortable and reliable.</p>
- <a class="btn" href="#services" data-t="explore">Explore Our Services</a>
-</section>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1 data-t="heroTitle">
+        Your Journey, <span>Our Priority</span>
+      </h1>
+      <p data-t="heroText">
+        Professional travel solutions for your international journey.
+      </p>
+      <a href="#contact" class="btn" data-t="contactUs">Contact Us</a>
+    </div>
+  </section>
 
-<section id="about">
- <div class="about">
-  <div>
-   <div class="section-title" style="text-align:start">
-    <h2 data-t="aboutTitle">About Adil Azizi Travel</h2>
-   </div>
-   <p data-t="aboutText">Adil Azizi Travel is committed to providing reliable travel solutions. From flight bookings to visa assistance and educational opportunities abroad, we help make your journey easier.</p>
-  </div>
-  <div class="about-box">
-   <h3 data-t="travelWithUs">Travel With Confidence</h3>
-   <p data-t="aboutBox">Professional support, personalized service and travel solutions designed around your needs.</p>
-  </div>
- </div>
-</section>
+  <section class="about" id="about">
+    <h2 class="section-title" data-t="aboutTitle">About Us</h2>
+    <p data-t="aboutText">
+      Adil Azizi Travel provides professional travel services,
+      including flight reservations, visa assistance, study abroad
+      opportunities, and religious travel services.
+      Our priority is customer satisfaction and reliable service.
+    </p>
+  </section>
 
-<section class="services" id="services">
- <div class="section-title">
-  <h2 data-t="servicesTitle">Our Services</h2>
-  <p data-t="servicesSubtitle">Everything you need for your next journey</p>
- </div>
- <div class="cards">
-  <div class="card"><div class="symbol">✈️</div><h3 data-t="flightTitle">Flight Tickets</h3><p data-t="flightText">Domestic and international flight reservations.</p></div>
-  <div class="card"><div class="symbol">🌍</div><h3 data-t="visaTitle">Visa Services</h3><p data-t="visaText">Tourist, business, medical and visit visa assistance.</p></div>
-  <div class="card"><div class="symbol">🎓</div><h3 data-t="studyTitle">Study Abroad</h3><p data-t="studyText">University admissions and educational guidance.</p></div>
-  <div class="card"><div class="symbol">🕋</div><h3 data-t="umrahTitle">Umrah & Hajj</h3><p data-t="umrahText">Travel arrangements for your sacred journey.</p></div>
-  <div class="card"><div class="symbol">🛂</div><h3 data-t="permitTitle">Exit Permit Assistance</h3><p data-t="permitText">Guidance and assistance with exit permit procedures.</p></div>
-  <div class="card"><div class="symbol">🤝</div><h3 data-t="supportTitle">Travel Support</h3><p data-t="supportText">Personal assistance for your travel needs.</p></div>
- </div>
-</section>
+  <section id="services">
+    <h2 class="section-title" data-t="servicesTitle">Our Services</h2>
+    <p class="section-subtitle" data-t="servicesSubtitle">
+      Complete travel solutions in one place.
+    </p>
 
-<section id="contact">
- <div class="section-title">
-  <h2 data-t="contactTitle">Contact Us</h2>
-  <p data-t="contactSubtitle">We are here to help you plan your journey.</p>
- </div>
- <div class="contact-grid">
-  <div class="contact-item"><h3 data-t="emailTitle">Email</h3><p><a href="mailto:info@azizitravel.com">info@azizitravel.com</a></p><p><a href="mailto:adilazizitravels@gmail.com">adilazizitravels@gmail.com</a></p></div>
-  <div class="contact-item"><h3 data-t="officeTitle">Office Address</h3><p data-t="address">Bicycle Street, Hassan Tower, 3rd Floor, Office D11, Jalalabad, Nangarhar, Afghanistan.</p></div>
-  <div class="contact-item"><h3 data-t="websiteTitle">Website</h3><p>www.azizitravel.com</p></div>
- </div>
-</section>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">✈️</div>
+        <h3 data-t="flightTitle">Flight Tickets</h3>
+        <p data-t="flightText">
+          Domestic and international flight reservations.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🌍</div>
+        <h3 data-t="visaTitle">Visa Services</h3>
+        <p data-t="visaText">
+          Tourist, business, medical and visit visa assistance.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🎓</div>
+        <h3 data-t="studyTitle">Study Abroad</h3>
+        <p data-t="studyText">
+          University admissions and international study guidance.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🕋</div>
+        <h3 data-t="umrahTitle">Umrah & Hajj</h3>
+        <p data-t="umrahText">
+          Travel arrangements and support for Umrah and Hajj.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">📄</div>
+        <h3 data-t="permitTitle">Exit Permit Assistance</h3>
+        <p data-t="permitText">
+          Assistance with exit permit procedures.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🤝</div>
+        <h3 data-t="supportTitle">Travel Support</h3>
+        <p data-t="supportText">
+          Professional assistance for your travel needs.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="section-title" data-t="contactTitle">Contact Us</h2>
+    <p data-t="contactSubtitle">
+      We are ready to assist you with your travel plans.
+    </p>
+
+    <div class="contact-details">
+      <p>📧 <a href="mailto:info@azizitravel.com">info@azizitravel.com</a></p>
+      <p>📧 <a href="mailto:adilazizitravels@gmail.com">adilazizitravels@gmail.com</a></p>
+      <p>📍 <span data-t="address">Bicycle Street, Hassan Tower, 3rd Floor, Office D11, Jalalabad, Nangarhar, Afghanistan.</span></p>
+    </div>
+  </section>
 </main>
 
 <footer>
- <p>© <span id="year"></span> <span>Adil Azizi Travel</span>. <span data-t="rights">All Rights Reserved.</span></p>
+  <p>© <span id="year"></span> <span id="footerBrand">ADIL AZIZI TRAVEL</span>. <span data-t="rights">All Rights Reserved.</span></p>
 </footer>
 
 <script>
-const translations={
-en:{
-home:"Home",about:"About Us",services:"Services",contact:"Contact",
-heroTitle:'Your Journey, <span>Our Priority</span>',
-heroText:"Discover the world with confidence. We make your travel plans simple, comfortable and reliable.",
-explore:"Explore Our Services",aboutTitle:"About Adil Azizi Travel",
-aboutText:"Adil Azizi Travel is committed to providing reliable travel solutions. From flight bookings to visa assistance and educational opportunities abroad, we help make your journey easier.",
-travelWithUs:"Travel With Confidence",aboutBox:"Professional support, personalized service and travel solutions designed around your needs.",
-servicesTitle:"Our Services",servicesSubtitle:"Everything you need for your next journey",
-flightTitle:"Flight Tickets",flightText:"Domestic and international flight reservations.",
-visaTitle:"Visa Services",visaText:"Tourist, business, medical and visit visa assistance.",
-studyTitle:"Study Abroad",studyText:"University admissions and educational guidance.",
-umrahTitle:"Umrah & Hajj",umrahText:"Travel arrangements for your sacred journey.",
-permitTitle:"Exit Permit Assistance",permitText:"Guidance and assistance with exit permit procedures.",
-supportTitle:"Travel Support",supportText:"Personal assistance for your travel needs.",
-contactTitle:"Contact Us",contactSubtitle:"We are here to help you plan your journey.",
-emailTitle:"Email",officeTitle:"Office Address",address:"Bicycle Street, Hassan Tower, 3rd Floor, Office D11, Jalalabad, Nangarhar, Afghanistan.",
-websiteTitle:"Website",rights:"All Rights Reserved."
-},
-ps:{
-home:"کور",about:"زموږ په اړه",services:"خدمات",contact:"اړیکه",
-heroTitle:'ستاسو سفر، <span>زموږ لومړیتوب</span>',
-heroText:"په ډاډه زړه نړۍ وګرځئ. ستاسو د سفر چارې په اسانه او باوري توګه ترسره کوو.",
-explore:"زموږ خدمات وګورئ",aboutTitle:"د عادل عزيزي سفرونو اداره",
-aboutText:"د عادل عزيزي سفرونو اداره د باوري سفري خدماتو وړاندې کولو ته ژمنه ده. د الوتنې ټکټونو، ویزو او بهرنیو زده کړو په برخه کې ستاسو ملتیا کوو.",
-travelWithUs:"په ډاډه زړه سفر وکړئ",aboutBox:"مسلکي مشورې، ځانګړي خدمات او ستاسو د اړتیاوو مطابق سفري اسانتیاوې.",
-servicesTitle:"زموږ خدمات",servicesSubtitle:"ستاسو د راتلونکي سفر لپاره اړین خدمات",
-flightTitle:"د الوتنې ټکټونه",flightText:"کورني او نړیوال د الوتنې ټکټونه.",
-visaTitle:"د ویزو خدمات",visaText:"سیاحتي، سوداګریزې، طبي او د لیدنې ویزې.",
-studyTitle:"بهرنۍ زده کړې",studyText:"د پوهنتونونو داخله او د زده کړو لارښوونه.",
-umrahTitle:"عمره او حج",umrahText:"ستاسو د سپېڅلي سفر لپاره د سفر اسانتیاوې.",
-permitTitle:"د خروج پرمټ خدمات",permitText:"د خروج پرمټ په چارو کې لارښوونه او مرسته.",
-supportTitle:"د سفر ملاتړ",supportText:"ستاسو د سفر اړتیاوو لپاره ځانګړې مرسته.",
-contactTitle:"اړیکه ونیسئ",contactSubtitle:"ستاسو د سفر په پلان جوړولو کې مرسته کوو.",
-emailTitle:"برېښنالیک",officeTitle:"د دفتر پته",address:"بایسکل کوڅه، حسن ټاور، درېیم پوړ، دفتر D11، جلال اباد، ننګرهار، افغانستان.",
-websiteTitle:"وېب‌سایټ",rights:"ټول حقوق خوندي دي."
-},
-fa:{
-home:"صفحه اصلی",about:"درباره ما",services:"خدمات",contact:"تماس",
-heroTitle:'سفر شما، <span>اولویت ما</span>',
-heroText:"با اطمینان سفر کنید. ما برنامه‌های سفر شما را آسان، راحت و قابل اعتماد می‌سازیم.",
-explore:"مشاهده خدمات ما",aboutTitle:"درباره آژانس مسافرتی عادل عزیزی",
-aboutText:"آژانس مسافرتی عادل عزیزی متعهد به ارائه خدمات قابل اعتماد سفر است. از رزرواسیون تکت پرواز تا خدمات ویزه و فرصت‌های تحصیلی در خارج از کشور، همراه شما هستیم.",
-travelWithUs:"با اطمینان سفر کنید",aboutBox:"حمایت مسلکی، خدمات اختصاصی و راه‌حل‌های سفر مطابق نیازهای شما.",
-servicesTitle:"خدمات ما",servicesSubtitle:"تمام خدمات مورد نیاز برای سفر بعدی شما",
-flightTitle:"تکت پرواز",flightText:"رزرو پروازهای داخلی و بین‌المللی.",
-visaTitle:"خدمات ویزه",visaText:"خدمات ویزه سیاحتی، تجارتی، صحی و دیدار.",
-studyTitle:"تحصیل در خارج",studyText:"اخذ پذیرش پوهنتون و مشوره تحصیلی.",
-umrahTitle:"عمره و حج",umrahText:"تنظیم سفر برای سفر مقدس شما.",
-permitTitle:"خدمات پرمیت خروج",permitText:"راهنمایی و همکاری در امور پرمیت خروج.",
-supportTitle:"پشتیبانی سفر",supportText:"کمک اختصاصی برای نیازهای سفر شما.",
-contactTitle:"با ما تماس بگیرید",contactSubtitle:"ما برای برنامه‌ریزی سفر شما آماده همکاری هستیم.",
-emailTitle:"ایمیل",officeTitle:"آدرس دفتر",address:"سرک بایسکل، حسن تاور، منزل سوم، دفتر D11، جلال‌آباد، ننگرهار، افغانستان.",
-websiteTitle:"وب‌سایت",rights:"تمام حقوق محفوظ است."
-}
+const translations = {
+  en: {
+    brandName: "ADIL AZIZI TRAVEL",
+    home: "Home",
+    about: "About Us",
+    services: "Services",
+    contact: "Contact",
+    heroTitle: 'Your Journey, <span>Our Priority</span>',
+    heroText: "Professional travel solutions for your international journey.",
+    contactUs: "Contact Us",
+    aboutTitle: "About Us",
+    aboutText: "Adil Azizi Travel provides professional travel services, including flight reservations, visa assistance, study abroad opportunities, and religious travel services. Our priority is customer satisfaction and reliable service.",
+    servicesTitle: "Our Services",
+    servicesSubtitle: "Complete travel solutions in one place.",
+    flightTitle: "Flight Tickets",
+    flightText: "Domestic and international flight reservations.",
+    visaTitle: "Visa Services",
+    visaText: "Tourist, business, medical and visit visa assistance.",
+    studyTitle: "Study Abroad",
+    studyText: "University admissions and international study guidance.",
+    umrahTitle: "Umrah & Hajj",
+    umrahText: "Travel arrangements and support for Umrah and Hajj.",
+    permitTitle: "Exit Permit Assistance",
+    permitText: "Assistance with exit permit procedures.",
+    supportTitle: "Travel Support",
+    supportText: "Professional assistance for your travel needs.",
+    contactTitle: "Contact Us",
+    contactSubtitle: "We are ready to assist you with your travel plans.",
+    address: "Bicycle Street, Hassan Tower, 3rd Floor, Office D11, Jalalabad, Nangarhar, Afghanistan.",
+    rights: "All Rights Reserved."
+  },
+
+  ps: {
+    brandName: "عادل عزیزي سیاحتي شرکت",
+    home: "کور",
+    about: "زموږ په اړه",
+    services: "زموږ خدمات",
+    contact: "اړیکه",
+    heroTitle: 'ستاسو سفر، <span>زموږ لومړیتوب</span>',
+    heroText: "ستاسو د نړیوالو سفرونو لپاره مسلکي سیاحتي خدمات.",
+    contactUs: "اړیکه ونیسئ",
+    aboutTitle: "زموږ په اړه",
+    aboutText: "عادل عزیزي سیاحتي شرکت د الوتنو د ټکټونو، ویزو، تحصیلي فرصتونو او مذهبي سفرونو په برخه کې مسلکي خدمات وړاندې کوي. زموږ لومړیتوب د مشتریانو رضایت او باوري خدمتونه دي.",
+    servicesTitle: "زموږ خدمات",
+    servicesSubtitle: "ستاسو ټول سیاحتي خدمات په یوه ځای کې.",
+    flightTitle: "د الوتنې ټکټونه",
+    flightText: "د کورنیو او نړیوالو الوتنو د ټکټونو ریزرف او صادرول.",
+    visaTitle: "د ویزې خدمات",
+    visaText: "د سیاحتي، سوداګریزو، طبي او لیدنې ویزو خدمات.",
+    studyTitle: "بهر کې زده کړې",
+    studyText: "د پوهنتونونو داخلې او د بهرنیو زده کړو لارښوونه.",
+    umrahTitle: "عمره او حج",
+    umrahText: "د عمرې او حج د سفرونو تنظیم او اړوند خدمات.",
+    permitTitle: "د خروجۍ خدمات",
+    permitText: "د خروجۍ اجازې د چارو په برخه کې مرسته.",
+    supportTitle: "د سفرونو ملاتړ",
+    supportText: "ستاسو د سفر اړتیاوو لپاره مسلکي مرسته.",
+    contactTitle: "اړیکه ونیسئ",
+    contactSubtitle: "ستاسو د سفرونو په چارو کې مرستې ته چمتو یو.",
+    address: "بایسکل کوڅه، حسن ټاور، درېیم پوړ، D11 دفتر، جلال‌آباد، ننګرهار، افغانستان.",
+    rights: "ټول حقوق خوندي دي."
+  },
+
+  fa: {
+    brandName: "شرکت سیاحتی عادل عزیزی",
+    home: "صفحه اصلی",
+    about: "درباره ما",
+    services: "خدمات ما",
+    contact: "تماس",
+    heroTitle: 'سفر شما، <span>اولویت ما</span>',
+    heroText: "خدمات مسلکی سفر برای سفرهای داخلی و بین‌المللی شما.",
+    contactUs: "با ما تماس بگیرید",
+    aboutTitle: "درباره ما",
+    aboutText: "شرکت سیاحتی عادل عزیزی خدمات مسلکی سفر، از جمله رزرواسیون تکت‌های پرواز، خدمات ویزه، فرصت‌های تحصیلی و سفرهای مذهبی را ارائه می‌کند. رضایت مشتریان و خدمات قابل اعتماد اولویت ما است.",
+    servicesTitle: "خدمات ما",
+    servicesSubtitle: "تمام خدمات سفر در یک مکان.",
+    flightTitle: "تکت‌های پرواز",
+    flightText: "رزرواسیون پروازهای داخلی و بین‌المللی.",
+    visaTitle: "خدمات ویزه",
+    visaText: "خدمات ویزه سیاحتی، تجارتی، صحی و دیدار.",
+    studyTitle: "تحصیل در خارج",
+    studyText: "اخذ پذیرش پوهنتون‌ها و راهنمایی تحصیلات بین‌المللی.",
+    umrahTitle: "عمره و حج",
+    umrahText: "تنظیم سفر و خدمات مربوط به عمره و حج.",
+    permitTitle: "خدمات اجازه خروج",
+    permitText: "کمک در مراحل اخذ اجازه خروج.",
+    supportTitle: "پشتیبانی سفر",
+    supportText: "کمک مسلکی برای نیازمندی‌های سفر شما.",
+    contactTitle: "با ما تماس بگیرید",
+    contactSubtitle: "برای تنظیم سفرهای شما آماده همکاری هستیم.",
+    address: "سرک بایسکل، حسن تاور، منزل سوم، دفتر D11، جلال‌آباد، ننگرهار، افغانستان.",
+    rights: "تمام حقوق محفوظ است."
+  }
 };
-const language=document.getElementById("language");
-function setLanguage(lang){
- document.documentElement.lang=lang;
- document.documentElement.dir=lang==="en"?"ltr":"rtl";
- document.querySelectorAll("[data-t]").forEach(el=>{
-  const key=el.dataset.t;
-  if(translations[lang][key])el.innerHTML=translations[lang][key];
- });
+
+function changeLanguage(lang) {
+  const words = translations[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "en" ? "ltr" : "rtl";
+
+  document.querySelectorAll("[data-t]").forEach(element => {
+    const key = element.getAttribute("data-t");
+    if (words[key] !== undefined) {
+      element.innerHTML = words[key];
+    }
+  });
+
+  document.getElementById("brandName").textContent = words.brandName;
+  document.getElementById("footerBrand").textContent = words.brandName;
 }
-language.addEventListener("change",e=>setLanguage(e.target.value));
-document.getElementById("year").textContent=new Date().getFullYear();
-setLanguage("en");
+
+document.getElementById("language").addEventListener("change", function() {
+  changeLanguage(this.value);
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+changeLanguage("en");
 </script>
+
 </body>
 </html>
